@@ -1,17 +1,37 @@
-# NOMECLATURA (CASE):
-1. `JAVA`
-Apenas uma classe por arquivo. E o nome da classe é o mesmo nome do arquivo, em [PascalCase]. Ex: Arquivo `Usuario`.java, classe `Usuario`.
+Projeto Fokus: 👋
 
-2. `Python`
-Posso ter várias classes dentro de um arquivo.E o nome do arquivo não precisa ser o nome da classe. Ex: Arquivo `veiculo.py`, classe `Carro`, `Veiculo`, `Caminhao`.
-snake_case, nome_do_usuario.
+Esse é um projeto expo de uma aplicação para auxiliar na administração de tempo com  utilizando a técnica Pomodoro e um organizador de  Tarefas.
+Bonus: Verificador de CEP
+Funcionalidades 😉
 
-3. JSX -> Javascript + XML
-Uma function tem o case [dadosUsuarios][cammelCase].
-Quando você tem uma function que também é um componente, você irá utilizar o [Login][PascalCase] e por boas práticas, o nome do arquivo será o mesmo nome do componente mas utilizando o padrão snake_case.
+A aplicação permite que o usuário possa fazer a contagem de intervalo em três diferentes durações, gerenciar tarefas e verificar dados ligados ao código de endereçamento postal.
+A aplicação não possui um localstorage habilitado para o armazenamento de taferas.
 
-snake_case => dados_usuarios
-cammelCase => dadosUsuarios
-PascalCase => DadosUsuarios
-kebab-case => dados-usuarios
-"# prova_mobileAV2" 
+v1.0 - É possivel adicionar, excluir e marcar como feitas tarefas.
+Instalação :neckbeard:
+
+Faça o download do repositório
+
+ https://git clone [github.com/dvaaz/fokus_v1_completo.git](https://github.com/dvaaz/prova_mobileAV2.git)
+
+    Entre na pasta
+
+cd fokus_v1_completo
+
+    Como instalar o projeto
+
+npm install
+
+    Rode a aplicação
+
+npm start
+
+ou
+
+npm run web
+
+Tecnologias Utilizadas
+
+    Javascript
+    React
+    Expo
